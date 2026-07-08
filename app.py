@@ -90,4 +90,4 @@ with st.expander("ℹ️ About this App"):
         """
     )
 st.divider()
-st.caption("Developed by: [Kaushal soni] | [kaushalsonij@gmail.com] | [https://www.linkedin.com/in/kaushal-soni-b33884416/] | [https://github.com/kaushalsonij-ops/product]")    
+st.caption("Developed by Digicoders team")    
